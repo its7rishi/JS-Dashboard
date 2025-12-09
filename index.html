@@ -8,6 +8,76 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="dashboard">
+      <h1>📊 Sales Performance Dashboard</h1>
+
+      <div class="controls">
+        <div class="control-group">
+          <label for="regionSelect">Select Region:</label>
+          <select id="regionSelect">
+            <option value="all">All Regions</option>
+            <option value="North">North</option>
+            <option value="South">South</option>
+            <option value="East">East</option>
+            <option value="West">West</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="productSelect">Select Product:</label>
+          <select id="productSelect">
+            <option value="all">All Products</option>
+            <option value="Product A">Product A</option>
+            <option value="Product B">Product B</option>
+            <option value="Product C">Product C</option>
+            <option value="Product D">Product D</option>
+          </select>
+        </div>
+
+        <button onclick="refreshData()">🔄 Refresh Data</button>
+      </div>
+
+      <div class="stats">
+        <div class="stat-card">
+          <div class="stat-value" id="totalSales">$0</div>
+          <div class="stat-label">Total Sales</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="avgSales">$0</div>
+          <div class="stat-label">Average Sale</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="totalOrders">0</div>
+          <div class="stat-label">Total Orders</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="topRegion">-</div>
+          <div class="stat-label">Top Region</div>
+        </div>
+      </div>
+
+      <div class="charts">
+        <div class="chart-container">
+          <div class="chart-title">Sales Over Time</div>
+          <div id="lineChart"></div>
+        </div>
+
+        <div class="chart-container">
+          <div class="chart-title">Sales by Region</div>
+          <div id="barChart"></div>
+        </div>
+
+        <div class="chart-container">
+          <div class="chart-title">Product Distribution</div>
+          <div id="pieChart"></div>
+        </div>
+
+        <div class="chart-container">
+          <div class="chart-title">Sales vs Orders Correlation</div>
+          <div id="scatterChart"></div>
+        </div>
+      </div>
+    </div>
     <script src="script.js"></script>
   </body>
 </html>
